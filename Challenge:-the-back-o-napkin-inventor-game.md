@@ -1,10 +1,14 @@
-In your teams, your first challenge is to innovate a part of the door: doorknob, hinges, peephole, automation, size, shape, function, purpose, etc.
+Do you accept this challenge?!
+  * Below are several challenges which your facilitator will walk you through.  The first set of challenges (drawings) will be done on your own; the second set of challenges will be done as a team.
+  * This activity is a "brainstorm" activity and is all about having fun and laughing at each other's "back of the napkin" drawings.
+  * This is all fun and games, so enjoy, smile and laugh.
 
-Note to instructor: prior to this challenge-game being played having an "ice breaker" game such as a "speed-dating a CEO" drinks and/or some other activity to get the right skills onto the team (esp a CEO and CTO paired) is essential.  See 'Pages' > "Challenge" on the right side of this page. -->
+Note to instructor: prior to the below challenges being played, having an "ice breaker" game such as a "speed-dating a CEO" drinks and/or some other activity to get the team divided up per skill is required (a team must have a CEO and CTO at the very minimum and ideally a CMO, CPO, CFO, etc).  See 'Pages' > "Challenge" on the right side of this page for examples of ice breaker games. -->
 
 What you'll need:
-  * A large piece of paper and markers/crayons for each person.
-  * Imaginary teams roles (everyone will need to pretend you are at a mystery dinner party, where everyone must embrace their inner thesbian and act as one of the following caricatures):
+  * Teams should be sitting together having declared which role on the team they are going to play.
+  * A large piece of paper and markers/crayons in front of each person.
+  * Imaginary teams roles (everyone will need to pretend you are at a mystery dinner party, where everyone must embrace their inner thesbian and act as one of the following characters):
     * CEO (Chief Executive Officer): You are going to play the part of [Steve Jobs](https://en.wikipedia.org/wiki/Steve_Jobs) or [Larry Page](https://en.wikipedia.org/wiki/Larry_Page), you are a leader who listens and helps the group makes decisions, using both "smiles" and "cries" to motivate your team into all pulling in the same direction.  You are both rewarding when someone has a good idea and equally stern when a team member is not focusing on the task at hand.  The company lives or dies by your leadership and the board (aka Shark's Den) will either fire you or invest in the company further.
     * CTO (Chief Technical Officer): You play the part of [Wozniak](https://en.wikipedia.org/wiki/Steve_Wozniak) or [Brin](https://en.wikipedia.org/wiki/Sergey_Brin), you have intellectual intelligence and are not afraid to talk about the technical details late into the night.  Your product must be technically perfect, but must also deliver early and often so it can be tested with customers.  The CTO and CMO are continually pushing you to give them a new iteration of the product.
     * CPO (Chief Product Officer) and/or CFO (Chief Financial Officer): The business savvy member of the team responsible for the value this product will bring to the customer.  You know all the customers who might want to use this product and have an eye for detail.  You are fierce and continually demand that the product be tested with customers to make sure it remains relevant and better than the competitor product.  You are not afraid to walk up to strangers and ask them what they think of the product, your business and other team members.  Above all else you want to see this company produce a product that everyone in the world will want to use.  Example persona: [Marissa Mayer](https://en.wikipedia.org/wiki/Marissa_Mayer).
