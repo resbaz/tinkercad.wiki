@@ -13,7 +13,7 @@ We'll start off by doing a round of speed dating, where every person is given tw
 
 1. Why are you at the Shark's Den?
 2. What is your key strength that you could bring to a team?
-3. If you could describe yourself in one word, what would that word be?
+3. If you could describe your best traits in three words, what would they be?
 
 Attendees rotate every two minutes until all attendees have 'dated each other'. They will then be given a couple of minutes to talk among themselves and reflect on their answers.
 
