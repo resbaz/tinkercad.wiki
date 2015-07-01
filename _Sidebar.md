@@ -9,4 +9,6 @@ Agenda:
     * (B) - real door
     * (C) - feature of a door
     * (D) - pitch feature product to team
-  * (6)DFF: 7:00 - 7:30pm: TinkerCAD lesson no.1
+  * (6)DFF: 7:00 - 7:20pm: TinkerCAD lesson no.1
+  * (7)DFF: 7:20 - 7:40pm: TinkerCAD lesson no.2
+  * (8)DFF: 7:40 - 8pm: Homework
