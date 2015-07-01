@@ -5,7 +5,7 @@ By the end of this section, the objective should be to get the attendees into gr
 * CMO: The marketer
 * CFO: Testing and traction
 
-`NOTE: If there are not enough attendees to assemble a group of four, the priority should beo assemble a group with at least a CEO and CTO.`
+`NOTE: If there are not enough attendees to assemble a group of four, the priority should be to assemble a group with at least a CEO and CTO.`
 
 ### Individual Speed Dating Session
 
