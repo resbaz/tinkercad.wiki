@@ -42,29 +42,48 @@ REAL-WORLD: With your eyes still closed I want you to think about about a real d
   * You should be able to visualise this door and its various details and features: you should be able to see what the door knob looks like; how the lock jiggles when you unlock it; how high the peep-hole is; do you have to step up into the door; what is different about this door than any other door you have encountered, what is the same; why this the door beautiful or ugly; does the door slam shut or stay open; does the door have hinges; does it make a sound when it opens; how do you signal someone to open the door (a doorbell?); how is the door opened and closed?  
 
 ### Solve Task no.2: Draw 
+  * Draw the door you just saw in your minds eye in 15 seconds. If you have extra time, label the parts which are the most memorable features of the door.
 
 ## Task no.3
-INVENT: based on those two different doors I want you to focus on the specific features of that door which you have drawn, perhaps it is a specific part like a doorknob or hinge, or perhaps you focused on the aesthetic of the door.  If you could reinvent one of those doors what would it look like?  Why would your new door be different and exciting to use?  Why would someone else want to use this new kind of door?  
+INVENT: based on those two different doors I want you to focus on the specific features of that door which you have drawn, perhaps it is a specific part like a doorknob or hinge, or perhaps you focused on the aesthetic of the door.  If you could reinvent one of those doors what would it look like?  Why would your new door be different and exciting to use?  Why would someone else want to use this new kind of door?  What is cool about your newly invented door?
 
 ### Solve Task no.3
+  * Turn your paper over, take five minutes to think and now draw a new innovative door.  It could be based on one of the two doors or it could be a difference door altogether.
+  * If you are getting stuck, try and think about what the opposite of your door might look like and then iterate your design. 
+  * If all else fails, just make it funny and entertaining as you are going to be presenting to your team as the next task.
 
 ## Task no.4
-SIMPLIFY: 
-### Solve Task no.4
+SIMPLIFY: Come up with a fourteen second pitch of your idea.
+  * ProTip, to do a "snakes on the plan pitch" fill in these blanks:  "My product does ___________ and it like ____________ but has his special sauce."
 
-## Task no.5
-BACK-O-NAPKIN: For your first iteration, just draw the door as simply as possible
-### Solve Task no.5
+### Solve Task no.4
+  * Present your pitch to your team within 30 seconds.  You should be able to tweet/text your pitch, it's that short!  Your drawing should say the rest.
 
 # Challenge no.2
-Aim of second challenge:
+Aim of second challenge: to start designing as a team on the "back of a napkin".
+
+You never know when an idea is going to hit you and drawing that idea and quickly talking through the idea is the most important step.  The napkin or piece of paper is iteration zero and will be one of hundreds (if not thousands) of iterations as you make your way to designing a product for real users!
+
+## Task no.5
+BACK-O-NAPKIN: As a team combine you drawings into a single drawing.
+  * The CEO should lead this task
+  * The CTO should project what kind of technical know how and skill will be needed and think about if the team has those skills.
+  * The CPO/CMO should be thinking about which customer audiences will want the product.
+  * The CFO should be thinking about about whom the competitors are and how to get proof that the product is viable and has value in the marketplace.
+
+### Solve Task no.5
+  * Everyone should have a go at drawing the same product once it is agreed, as they will need to use this drawing as their schematic for modelling the product in the 3D Modelling Tool.
+  * By the end of this task you should all have agreed which "door product" you are going to try and create a 3D model for; the drawing will act at the schematic for the next lesson on how to use TinkerCAD.
 
 ## Task no.6 
 MINIMUM VIABLE PRODUCT (MVP)
-    * The challenge: the CTO 
+  * The challenge: the CTO now needs to start designing the product in a 3D modelling / drawing application. 
+  * The other staff can help by learning how to use the software, not because they will be the designers but because they need to be able to speak the technical language of the CTO so they can feed into the development iterations.
+  * The CEO needs to motivate and make sure everyone has the necessary skills to be able to speak with the CTO.  The CTO needs to know everything there is to know about the technology involved.
 
 ### Solve task no.6
+  * Everyone 
 
 # Homework
   * @CEO collect everyone's emails (or if you prefer a different communication technology (WhatsApp, Twitter, Hangout, Gitter, group SMS, etc), use what everyone will agree upon to use over the next month.
-  * @ALL everyone go home and take a picture of your door
+  * @ALL everyone to email around pictures of doors which relate to the product you have agreed to design.
