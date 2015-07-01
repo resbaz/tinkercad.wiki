@@ -35,6 +35,8 @@ Note to facilitator re notation below: Challenge > Tasks > Solve
 ### Solve Task no.1
   * Draw the door you just saw in your minds eye in 15 seconds. If you have extra time, label the parts which are the coolest features of the door.
 
+![Your drawing should look like this ;D](http://katalog.ganter-griff.de/catalog-images/ganter/bd11cda5-d1a6-4f07-8cbf-2bfce0727661/GN-115-Latches-lockable-black-plastic-coated-sketch.png)
+
 ## Task no.2
 REAL-WORLD: With your eyes still closed I want you to think about about a real door; a door you interact with right now on day to day basis; a door which you go through everyday and have done multiple times in the past month or two.  
   * You should be able to visualise this door and its various details and features: you should be able to see what the door knob looks like; how the lock jiggles when you unlock it; how high the peep-hole is; do you have to step up into the door; what is different about this door than any other door you have encountered, what is the same; why this the door beautiful or ugly; does the door slam shut or stay open; does the door have hinges; does it make a sound when it opens; how do you signal someone to open the door (a doorbell?); how is the door opened and closed?  
