@@ -23,7 +23,7 @@ The next stage will require a whiteboard. Divide up the whiteboard into four col
 
 ![](https://pbs.twimg.com/media/CIzJhxKVEAA9wC2.jpg)
 
-The host should briefly go though each column discussing each role. From the individual speed dating session, attendees would have heard their peers describe themselves in a single word. The host should therefore go through each column and ask what words (which they heard during the speed dating) would go into each column. The point of this is to facilitate decisions before they go up to the white board.
+The host should briefly go though each column discussing each role. From the individual speed dating session, attendees would have heard their peers describe themselves in three worda. The host should therefore go through each column and ask what words (which they heard during the speed dating) would go into each column. The point of this is to facilitate decisions before they go up to the white board.
 
 The host should then get each person individually up to the whiteboard and do the following:
 
