@@ -21,7 +21,8 @@ Challenge > Tasks > Solve:
 
 Task no.1: IMAGINE: everyone close your eyes, think about your favorite door:
   * perhaps it is a door from your childhood (a door you saw every day), perhaps it is a very unique door you saw in a movie or on a submarine or airplane, perhaps it is not very "door like" (more of a "portal" or a "cubbie-hole"), perhaps it is a door you could imagine being used in space or on another planet.  ACCESS THAT PART OF YOUR MIND WHICH LIKES TO DREAM AND IMAGINE!
-  * Solve: Draw the door you just saw in your minds eye in 30 seconds.  
+
+Solve: Draw the door you just saw in your minds eye in 15 seconds. If you have extra time, label the parts which are important.
 
 Task no.2: REAL-WORLD: With your eyes still closed I want you to think about about a door which you interact with right now, a door which you go through everyday and have done multiple times in the past month or two.  
   * You should be able to visualise this door and various details: you should be able to see what the door knob looks like; how the lock jiggles when you unlock it; how high the peep-hole is; do you have to step up into the door; what is different about this door than any other door you have encountered, what is the same; why this the door beautiful or ugly; does the door slam shut or stay open; does the door have hinges; does it make a sound when it opens; how do you signal someone to open the door (a doorbell?); how is the door opened and closed?  
