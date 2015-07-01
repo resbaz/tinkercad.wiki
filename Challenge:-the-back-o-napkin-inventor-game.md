@@ -26,21 +26,34 @@ What you'll need:
 ### Solve Task no.1
   * Draw the door you just saw in your minds eye in 15 seconds. If you have extra time, label the parts which are important.
 
-Task no.2: REAL-WORLD: With your eyes still closed I want you to think about about a door which you interact with right now, a door which you go through everyday and have done multiple times in the past month or two.  
+## Task no.2
+REAL-WORLD: With your eyes still closed I want you to think about about a door which you interact with right now, a door which you go through everyday and have done multiple times in the past month or two.  
   * You should be able to visualise this door and various details: you should be able to see what the door knob looks like; how the lock jiggles when you unlock it; how high the peep-hole is; do you have to step up into the door; what is different about this door than any other door you have encountered, what is the same; why this the door beautiful or ugly; does the door slam shut or stay open; does the door have hinges; does it make a sound when it opens; how do you signal someone to open the door (a doorbell?); how is the door opened and closed?  
-  * Solve A: Draw How could these things be changed, enhanced or reinvented?
 
-Task no.3: INVENT: based on those two different doors I want you to focus on the specific features of that door which you have drawn, perhaps it is a specific part like a doorknob or hinge, or perhaps you focused on the aesthetic of the door.  If you could reinvent one of those doors what would it look like?  Why would your new door be different and exciting to use?  Why would someone else want to use this new kind of door?  
+### Solve Task no.2: Draw How could these things be changed, enhanced or reinvented?
 
+## Task no.3
+INVENT: based on those two different doors I want you to focus on the specific features of that door which you have drawn, perhaps it is a specific part like a doorknob or hinge, or perhaps you focused on the aesthetic of the door.  If you could reinvent one of those doors what would it look like?  Why would your new door be different and exciting to use?  Why would someone else want to use this new kind of door?  
 
-Task no.4: SIMPLIFY: 
+### Solve Task no.3
 
-Task no.5: BACK-O-NAPKIN: For your first iteration, just draw the door as simply as possible
+## Task no.4
+SIMPLIFY: 
+### Solve Task no.4
 
-Challenge (15 min)
-  * Group task no.1: MINIMUM VIABLE PRODUCT (MVP)
+## Task no.5
+BACK-O-NAPKIN: For your first iteration, just draw the door as simply as possible
+### Solve Task no.5
+
+# Challenge no.2
+Aim of second challenge:
+
+## Task no.6 
+MINIMUM VIABLE PRODUCT (MVP)
     * The challenge: the CTO 
 
-Homework
+### Solve task no.6
+
+# Homework
   * @CEO collect everyone's emails (or if you prefer a different communication technology (WhatsApp, Twitter, Hangout, Gitter, group SMS, etc), use what everyone will agree upon to use over the next month.
   * @ALL everyone go home and take a picture of your door
