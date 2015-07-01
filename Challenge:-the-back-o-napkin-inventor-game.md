@@ -5,7 +5,7 @@ What you'll need:
   * Imaginary Teams (Everyone pretend you are at a mystery dinner party, everyone must embrace their inner thesbian and act as one of the following caricatures):
     * CEO (Chief Executive Officer): You are going to play the part of Steve Jobs, you are a leader who listens and helps the group makes decisions, being both the 
     * CTO (Chief Technical Officer): You play the part of Wozniak, Page or Brin, you have
-    * CFO (Chief Financial Officer): The business savvy member of the team responsible for the value this product will bring to the customer.  You are fierce 
+    * CFO (Chief Financial Officer): The business savvy member of the team responsible for the value this product will bring to the customer.  You are fierce and continually demand that the product be tested with customer to make sure it remains relevant and better than the competitor product.
     * CMO (Chief Marketing Officer): You play the part of 
 
 Lesson (15min): 
