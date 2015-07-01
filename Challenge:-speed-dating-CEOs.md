@@ -1,4 +1,4 @@
-By the end of this section, the objective will be to get the attendees into groups of four. Each group should consist of the following roles:
+By the end of this section, the objective should be to get the attendees into groups of four. Each group should consist of the following roles:
 
 * CEO: The leader
 * CTO: The designer/engineer
