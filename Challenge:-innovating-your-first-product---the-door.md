@@ -13,10 +13,13 @@ What you'll need:
 ![TinkerCAD is a powerful tool which uses your ability to recognize shapes!](http://g02.a.alicdn.com/kf/HTB1khEyHVXXXXciXpXXq6xXFXXXt/Free-shipping-Baby-Wooden-Toys-Shape-Sorting-Cube-Kids-Educational-Toys-Blocks-Building-Toy-Gift.jpg)
 
 # Challenge no.3
-Geometries aka shapes!
-  * Using the paper drawing you have, try and recognize all the shapes that make up that drawing, i.e. if you are designing a wheel what are the basic shapes, cylinder, circle, taurus, etc.
-  * 
 
+## Task no.1
+Geometries aka shapes!
+  * Using the paper drawing you have, try and recognize all the shapes that make up that drawing, i.e. if you are designing a wheel what are the basic shapes, cylinder, circle, ring, taurus, etc.
+  * Try and recognize all these shapes: 
+
+### Solve Task no.1
 
 
 
