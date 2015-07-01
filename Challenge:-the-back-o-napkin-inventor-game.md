@@ -27,7 +27,7 @@ Task no.2: REAL-WORLD: With your eyes still closed I want you to think about abo
   * You should be able to visualise this door and various details: you should be able to see what the door knob looks like; how the lock jiggles when you unlock it; how high the peep-hole is; do you have to step up into the door; what is different about this door than any other door you have encountered, what is the same; why this the door beautiful or ugly; does the door slam shut or stay open; does the door have hinges; does it make a sound when it opens; how do you signal someone to open the door (a doorbell?); how is the door opened and closed?  
   * Solve A: Draw How could these things be changed, enhanced or reinvented?
 
-Task no.3: INVENT, based on those two different doors I want you to imagine how you might make a new kind of door.  If you could reinvent one of those doors what would it look like?  Why would your new door be different and exciting to use?  Why would someone else want to use this new kind of door?  
+Task no.3: INVENT: based on those two different doors I want you to focus on the specific features of that door which you have drawn, perhaps it is a specific part like a doorknob or hinge, or perhaps you focused on the aesthetic of the door.  If you could reinvent one of those doors what would it look like?  Why would your new door be different and exciting to use?  Why would someone else want to use this new kind of door?  
 
 
 Task no.4: SIMPLIFY: 
