@@ -23,8 +23,10 @@ What you'll need:
 
 Note to facilitator re notation below: Challenge > Tasks > Solve
 
-<blockquote class="twitter-tweet" lang="en"><p lang="en" dir="ltr">New TinkerCAD training going up: &quot;re-designing the door&quot; game <a href="https://twitter.com/hashtag/ResBaz?src=hash">#ResBaz</a> <a href="https://twitter.com/hashtag/CEO?src=hash">#CEO</a> <a href="https://twitter.com/hashtag/CTO?src=hash">#CTO</a> <a href="https://twitter.com/hashtag/CMO?src=hash">#CMO</a> <a href="https://twitter.com/hashtag/CFO?src=hash">#CFO</a> <a href="https://twitter.com/autodesk">@AutoDesk</a> <a href="http://t.co/SDHSsW57sM">pic.twitter.com/SDHSsW57sM</a></p>&mdash; David F. Flanders (@dfflanders) <a href="https://twitter.com/dfflanders/status/616071399912792064">July 1, 2015</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+![door locks, keys, handles](https://pbs.twimg.com/media/CIy5qmeVEAA6Tp4.png)
+![door bells, knockers, notifiers](https://pbs.twimg.com/media/CIy5rCEUkAAo7G3.png)
+![door hinges, automatic closing, opening](https://pbs.twimg.com/media/CIy5qHpUEAAgzjF.png)
+![door design, beauty, ornate](https://pbs.twimg.com/media/CIy5pdwUkAAkTIf.png)
 
 ## Task no.1 
   * IMAGINE: everyone close your eyes, think about the coolest door you have ever seen.
