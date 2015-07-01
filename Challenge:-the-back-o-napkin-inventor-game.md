@@ -1,4 +1,6 @@
-In teams, your first challenge is to innovate a part of the door: doorknob, hinges, peephole, automation, size, shape, function, purpose, etc.
+In your teams, your first challenge is to innovate a part of the door: doorknob, hinges, peephole, automation, size, shape, function, purpose, etc.
+
+Note to instructor: prior to this challenge-game being played having an "ice breaker" game such as a "speed-dating a CEO" drinks and/or some other activity to get the right skills onto the team (esp a CEO and CTO paired) is essential.  See 
 
 What you'll need:
   * A large piece of paper and markers/crayons for each person.
