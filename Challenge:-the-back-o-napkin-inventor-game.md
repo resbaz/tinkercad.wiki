@@ -4,19 +4,28 @@ Note to instructor: prior to this challenge-game being played having an "ice bre
 
 What you'll need:
   * A large piece of paper and markers/crayons for each person.
-  * Imaginary Teams (Everyone pretend you are at a mystery dinner party, everyone must embrace their inner thesbian and act as one of the following caricatures):
-    * CEO (Chief Executive Officer): You are going to play the part of Steve Jobs, you are a leader who listens and helps the group makes decisions, using both "smiles" and "cries" to motivate your team into all pulling in the same direction.  You are both rewarding when someone has a good idea and equally stern when a team member is not focusing on the task at hand.  The company lives or dies by your leadership and the board (aka Shark's Den) will either fire you or invest in the company further.
-    * CTO (Chief Technical Officer): You play the part of Wozniak, Page or Brin, you have intellectual intelligence and are not afraid to talk about the technical details late into the night.  Your product must be technically perfect, but must also deliver early and often so it can be tested with customers.  The CTO and CMO are continually pushing you to give them a new iteration of the product.
-    * CFO (Chief Financial Officer) aka Chief Product Officer: The business savvy member of the team responsible for the value this product will bring to the customer.  You are fierce and continually demand that the product be tested with customers to make sure it remains relevant and better than the competitor product.  You are not afraid to walk up to strangers and ask them what they think of the product, your business and other team members.  Above all else you want to see this company be sold for more money than even could imagine.
-    * CMO (Chief Marketing Officer): You are an excellent speaker aka "pitch artist" you have the 'gift of the gab' and an innate ability to meet anyone and immediately now what will interest them.  While the CTO might have the highest IQ (Intelligent Quotient) on the team, you have the highest EQ (Emotional Quotient).  You know how someone is feeling just by glimpsing at their face.  You could sell the product to anyone and are happy to get up and speak at anytime because you and the product are one.
+  * Imaginary teams roles (everyone will need to pretend you are at a mystery dinner party, where everyone must embrace their inner thesbian and act as one of the following caricatures):
+    * CEO (Chief Executive Officer): You are going to play the part of [Steve Jobs](https://en.wikipedia.org/wiki/Steve_Jobs) or [Larry Page](https://en.wikipedia.org/wiki/Larry_Page), you are a leader who listens and helps the group makes decisions, using both "smiles" and "cries" to motivate your team into all pulling in the same direction.  You are both rewarding when someone has a good idea and equally stern when a team member is not focusing on the task at hand.  The company lives or dies by your leadership and the board (aka Shark's Den) will either fire you or invest in the company further.
+    * CTO (Chief Technical Officer): You play the part of [Wozniak](https://en.wikipedia.org/wiki/Steve_Wozniak) or [Brin](https://en.wikipedia.org/wiki/Sergey_Brin), you have intellectual intelligence and are not afraid to talk about the technical details late into the night.  Your product must be technically perfect, but must also deliver early and often so it can be tested with customers.  The CTO and CMO are continually pushing you to give them a new iteration of the product.
+    * CPO (Chief Product Officer) and/or CFO (Chief Financial Officer): The business savvy member of the team responsible for the value this product will bring to the customer.  You know all the customers who might want to use this product and have an eye for detail.  You are fierce and continually demand that the product be tested with customers to make sure it remains relevant and better than the competitor product.  You are not afraid to walk up to strangers and ask them what they think of the product, your business and other team members.  Above all else you want to see this company produce a product that everyone in the world will want to use.  Example persona: [Marissa Mayer](https://en.wikipedia.org/wiki/Marissa_Mayer).
+    * CMO (Chief Marketing Officer) and/or Chief Financial Officer: You are an excellent speaker aka "pitch artist" you have the 'gift of the gab' and an innate ability to meet anyone and immediately now what will interest them.  While the CTO might have the highest IQ (Intelligent Quotient) on the team, you have the highest EQ (Emotional Quotient).  You know how someone is feeling just by glimpsing at their face.  You could sell the product to anyone and are happy to get up and speak at anytime because you are the first and foremost customer of the companies product.
 
 Lesson (15min): 
-  * 5min: Your guide will explain the task
-    * Lesson no.1: everyone close your eyes, think about your favorite door, perhaps it is a door from your childhood (a door you saw every day), perhaps it is a very unique door you saw in a movie or on a submarine or airplane, perhaps it is only door like, a portal or a cubbie-hole, perhaps it is a door you could imagine being used in space or on another planet.  ACCESS THAT PART OF YOUR MIND WHICH LIKES TO DREAM AND IMAGINE!
-    * Lesson no.2: With your eyes still closed I want you to think about about a door which you interact with right now, a door you go through everyday and have done multiple times (
+  * 5min: Your guide will provide an overview of the challenge and tasks which you as a team will be facing.
+
+Individual Challenge no.1
+    * Task no.1: IMAGINE: everyone close your eyes, think about your favorite door, perhaps it is a door from your childhood (a door you saw every day), perhaps it is a very unique door you saw in a movie or on a submarine or airplane, perhaps it is not very "door like" (more of a "portal" or a "cubbie-hole"), perhaps it is a door you could imagine being used in space or on another planet.  ACCESS THAT PART OF YOUR MIND WHICH LIKES TO DREAM AND IMAGINE!
+    * Task no.2: REAL-WORLD: With your eyes still closed I want you to think about about a door which you interact with right now, a door which you go through everyday and have done multiple times in the past month or two.  You should be able to visualise this door and various details: you should be able to see what the door knob looks like; how the lock jiggles when you unlock it; how high the peep-hole is; do you have to step up into the door; what is different about this door than any other door you have encountered, what is the same; why this the door beautiful or ugly; does the door slam shut or stay open; does the door have hinges; does it make a sound when it opens; how do you signal someone to open the door (a doorbell?); how is the door opened and closed?  How could these things be changed, enhanced or reinvented?
+    * Task no.3: INVENT, based on those two different doors I want you to imagine how you might make a new kind of door.  If you could reinvent one of those doors what would it look like?  Why would your new door be different and exciting to use?  Why would someone else want to use this new kind of door?  
+
+
+    * Task no.4: SIMPLIFY: 
+    * Task no.5: BACK-O-NAPKIN: For your first iteration, just draw the door as simply as possible
 
 Challenge (15 min)
-  * Group task no.1: 
-    * The challenge: re-design how the door works.
+  * Group task no.1: MINIMUM VIABLE PRODUCT (MVP)
+    * The challenge: the CTO 
 
-Homework (
+Homework
+  * @CEO collect everyone's emails (or if you prefer a different communication technology (WhatsApp, Twitter, Hangout, Gitter, group SMS, etc), use what everyone will agree upon to use over the next month.
+  * @ALL everyone go home and take a picture of your door
