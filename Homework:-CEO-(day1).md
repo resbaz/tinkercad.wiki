@@ -12,10 +12,17 @@ This will be the tool you use to communicate with your team mates during #Sharks
 - [Trello](https://trello.com/)
 - [Google Hangouts](http://www.google.com/+/learnmore/hangouts/)
 - [Slack](https://slack.com/)
+- And many others!
 
 It will be the CEOs responsibility to work with the team to decide on a community tool, and ensure that all team members utilise that tool for there communication. 
 
 ## Start preparing for the upcoming 'Pivot'!
+
+Silicon Valley Startup Entrepreneur [Eric Reis](https://en.wikipedia.org/wiki/Lean_startup#cite_note-leanstartupbook-1) defines a pivot as follows:
+
+A Pivot is a "_...structured course correction designed to test a new fundamental hypothesis about the product, strategy, and engine of growth._"
+
+
 
 setup community tool
 start prep for a upcoming pivot!
