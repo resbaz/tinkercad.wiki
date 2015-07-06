@@ -1,0 +1,1 @@
+6:20 - 6:30: Create a basic door. This can consist of basic rectangles, cylinders and squares
