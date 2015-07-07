@@ -27,7 +27,4 @@ The #SharksDen challenge doesn't expect the CEO and their teams to take a door d
 1.  All team members are passionate about.
 2.  Has market potential. 
 
-We advise that you start thinking about how to manage this. [This section needs more information]
-
-setup community tool
-start prep for a upcoming pivot!
+We advise that you start thinking about how to prepare and manage this. [This section needs more information]
