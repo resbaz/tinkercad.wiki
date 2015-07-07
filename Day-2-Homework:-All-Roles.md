@@ -8,7 +8,7 @@ Use TinkerCAD to design the first iteration of your new product.
 
 ## CMO
 
-Conduct market research on the first iteration of the product. What is the target audience.
+Conduct market research on the first iteration of the product. What is the target audience?
 
 ## CFO
 
