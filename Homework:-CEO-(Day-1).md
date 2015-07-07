@@ -22,7 +22,12 @@ Silicon Valley Startup Entrepreneur [Eric Reis](https://en.wikipedia.org/wiki/Le
 
 A Pivot is a "_...structured course correction designed to test a new fundamental hypothesis about the product, strategy, and engine of growth._"
 
+The #SharksDen challenge doesn't expect the CEO and their teams to take a door design right up to the final pitch session (unless of course your team is passionate about doors!). However as the CEO, you will need to be ready to manage your teams Pivot towards a product idea that:
 
+1.  All team members are passionate about.
+2.  Has market potential. 
+
+We advise that you start thinking about how to manage this. [This section needs more information]
 
 setup community tool
 start prep for a upcoming pivot!
