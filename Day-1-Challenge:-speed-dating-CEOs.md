@@ -33,4 +33,3 @@ The host should then get each person individually up to the whiteboard and do th
 
 After all attendees have filled in the whiteboard, the people nominated as CEO (ideally about four of them) will then need to pick their teams based on their speed dating and whiteboard sessions. The groups will be ready to move onto the product design sessions.
 
-
