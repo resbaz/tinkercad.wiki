@@ -15,6 +15,3 @@ Day 1 Homework for TinkcerCAD to CTOs
 [Aligning Objects in TinkerCAD](http://blog.tinkercad.com/2012/07/16/alignmenttool/)
 
 [Simple TinkerCAD Lessons by TinkerCAD](https://www.tinkercad.com/dashboard/lessons)
-
-[General Tips](http://blog.tinkercad.com/2015/04/10/tinkermath-rethink-common-core-with-3d-design-3d-modeling-or-3d-printing/)
-
