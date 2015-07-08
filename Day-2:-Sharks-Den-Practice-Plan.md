@@ -35,6 +35,12 @@ The host will not announce the winner just yet. The host should give the followi
 
 2. You haven't had a lot of time to work together. Having good strong relationships (within your business and without are important for success).
 
+After this quickly define the Pivot. Quote Eric Reis who state that the pivot is a "...structured course correction designed to test a new fundamental hypothesis about the product, strategy, and engine of growth."
 
+### Twitter as a startup pivot example:
 
-8pm + pivot pep talk group discussion around their new product for Mark 1 prototype + hw.
+**The most legendary pivot in social media history is the transformation of Odeo into Twitter.  Odeo began as a network where people could find and subscribe to podcasts, but the founders feared the company’s demise when iTunes began taking over the podcast niche. The company pivoted into a status-updating micro-blogging platform now worth 15 billion dollars.**
+
+Explain that it's not limited to start-ups. People pivot all the way through life. PhD candidates pivot after confirmation, researchers pivot their papers when rejected by reviewers, workers pivot their careers when they lose their jobs or change careers, and people pivot their lives when 'life happens'. Explain that you now have some skills, now we want them to pivot their team towards a viable product that the teams are passionate about.
+
+Move on to homework tasks.
