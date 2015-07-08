@@ -21,7 +21,7 @@ For the people doing the pitch, advise that their first pitch should have the fi
 
 7. Milestones [Not Required]: Here you will want to talk about your upcoming goals and when you plan to achieve them. 
 
-Let them know that you will be creating a panel of the team CEOs to advise the event host (who will act as the investor) on which design is best. CEOs of each team will have to opportunity to defend the design. The winner gets imaginary money (using a Gazillion dollar note as a prop to represent funding).
+Let them know that you will be creating a panel of the team CEOs to advise the event host (who will act as the investor) on which design is best. CEOs of each team will have to opportunity to defend the design. The winner gets imaginary money (using a Gazillion dollar note as a prop to represent funding). Specify that either the CTO, CMO or CFO will do the presentation.
 
 
 
