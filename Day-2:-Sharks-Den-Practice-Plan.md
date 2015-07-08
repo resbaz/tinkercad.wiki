@@ -23,11 +23,17 @@ For the people doing the pitch, advise that their first pitch should have the fi
 
 Let them know that you will be creating a panel of the team CEOs to advise the event host (who will act as the investor) on which design is best. CEOs of each team will have to opportunity to defend the design. The winner gets imaginary money (using a Gazillion dollar note as a prop to represent funding). Specify that either the CTO, CMO or CFO will do the presentation.
 
-## 7:30pm - 8:00pm: Presenting the pitch to the CEO panel:
+## 7:30pm - 8:00pm: Presenting the pitch to the CEO panel
 
 Each team will do the 3-minute pitch by presenting a slide deck (or otherwise) to the groups. Each talk will be timed. At the end, the panel will get together and will discuss the advantages and disadvantages of each design. The host will then take a few minutes to themselves before answering the winner.
 
-## 8:00pm: Pivot pep talk, group discussion and homework:
+## 8:00pm: Pivot pep talk, group discussion and homework
+
+The host will not announce the winner just yet. The host should give the following reasons:
+
+1. While the ideas are all interesting, we all didn't come here to do door designs. The team is the most essential part of any start-up. All members should be passionate about the product they are designing.
+
+2. You haven't had a lot of time to work together. Having good strong relationships (within your business and without are important for success).
 
 
 
