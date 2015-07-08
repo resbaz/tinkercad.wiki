@@ -43,4 +43,4 @@ After this quickly define the Pivot. Quote Eric Reis who state that the pivot is
 
 Explain that it's not limited to start-ups. People pivot all the way through life. PhD candidates pivot after confirmation, researchers pivot their papers when rejected by reviewers, workers pivot their careers when they lose their jobs or change careers, and people pivot their lives when 'life happens'. Explain that you now have some skills, now we want them to pivot their team towards a viable product that the teams are passionate about.
 
-Move on to homework tasks.
+[Move on to homework tasks.](https://github.com/resbaz/tinkercad/wiki/Day-2-Homework:-CEO,-CTO,-CMO,-CFO)
