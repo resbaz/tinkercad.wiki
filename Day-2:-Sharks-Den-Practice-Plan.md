@@ -1,4 +1,4 @@
-## 700pm - 7:30pm: Time to work on door design and pitch
+## 7:00pm - 7:30pm: Time to work on door design and pitch
 
 After learning basic TinkerCAD, the second hour will be used to do a practice run of the Sharks Den. Each team should be separated into two groups:
 
@@ -23,11 +23,12 @@ For the people doing the pitch, advise that their first pitch should have the fi
 
 Let them know that you will be creating a panel of the team CEOs to advise the event host (who will act as the investor) on which design is best. CEOs of each team will have to opportunity to defend the design. The winner gets imaginary money (using a Gazillion dollar note as a prop to represent funding). Specify that either the CTO, CMO or CFO will do the presentation.
 
+## 7:30pm - 8:00pm: Presenting the pitch to the CEO panel:
+
+Each team will do the 3-minute pitch by presenting a slide deck (or otherwise) to the groups. Each talk will be timed. At the end, the panel will get together and will discuss the advantages and disadvantages of each design. The host will then take a few minutes to themselves before answering the winner.
+
+## 8:00pm: Pivot pep talk, group discussion and homework:
 
 
-
-
-CMO/CFO working on pitches, CTO/CEO working on design:
-7:30 - 8:00pm Presenting the pitch to CEO dragon den panel
 
 8pm + pivot pep talk group discussion around their new product for Mark 1 prototype + hw.
