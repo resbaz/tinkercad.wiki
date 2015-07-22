@@ -6,7 +6,7 @@ Please submit your company name and team member names to the host (Paul) ASAP.
 
 ## CTO
 
-Have a 3D model and a 3D print of your model ready for the Panel.
+Have a 3D model and a 3D print of your model ready for the Panel. You are also welcome to bring a working prototype (if feasible).
 
 ## CMO
 
